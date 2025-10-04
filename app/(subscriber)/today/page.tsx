@@ -44,10 +44,9 @@ export default function TodayPage() {
   ];
 
   // Get relevant alerts for Today page
-  const subscriberId = 'sub-001';
   const todayAlerts = alerts.filter(
     (a) =>
-      a.subscriberId === subscriberId &&
+      a.subscriberId === subscriber.id &&
       (a.type === 'missed_dose' || a.type === 'critical_pause' || a.type === 'red_flag') &&
       a.status !== 'resolved'
   );

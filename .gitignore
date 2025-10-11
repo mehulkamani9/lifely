@@ -1,0 +1,15 @@
+.next/
+node_modules/
+*.tsbuildinfo
+*.local.*
+.env*
+.vercel
+.claude/
+.vscode/
+nul
+
+subscriber-app/.next/
+subscriber-app/node_modules/
+subscriber-app/tsconfig.tsbuildinfo
+subscriber-app/.env*
+subscriber-app/.vercel
